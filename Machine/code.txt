@@ -1,0 +1,23 @@
+#include "MacroInit.h"
+//#include "subFun1.c" //Example
+
+void Macro_main(IN *p)
+{
+ MarcoInit
+ //ToDo
+// ตรวจสอบรหัสหนังสือ
+IF D100 == "BK001" THEN
+    D110 = "การเขียนโปรแกรมเบื้องต้น"   // ชื่อหนังสือ
+    D111 = "2025/04/01"                    // วันที่ยืม
+ELSE IF D100 == "BK002" THEN
+    D110 = "เรียนรู้ Python อย่างง่าย"
+    D111 = "2025/04/15"
+ELSE
+    D110 = "ไม่พบข้อมูล"
+    D111 = "-"
+ENDIF
+
+// เปลี่ยนไปหน้า 2
+PAGE = 2
+
+}

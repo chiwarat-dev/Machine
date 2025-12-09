@@ -1,0 +1,5 @@
+Name:,Macro0
+Script status:(0-Compilation successfully,1-Compilation failed,2-Uncompiled,3-Unsaved)
+2
+variable count:,0
+Variable Name,Data type,Byte(B),R/W,Register,Address,Connection Type,Register index,PLC Station,Address
